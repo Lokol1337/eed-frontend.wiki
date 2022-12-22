@@ -26,13 +26,15 @@ back->front:
 	"count_action": unsigned int, // количество ответных действий
 	"array_actions": [ // массив ответных действий
 		{
-			"action_id": int, // id элемента, должного именить своё состояние
+			"apparat_id": int, // id аппаратуры
+			"action_id": int, // id элемента, должного именить своё состояние	
 			"action_value": string // необходимое состояние action-элемента
 		}, ...
 	],
 	"count_next": unsigned int, // количество следующих действий
 	"next_actions": [ // массив следующих действий
 		{
+			"apparat_id": int, // id аппаратуры
 			"next_id": int, // id элемента, должного именить своё состояние
 			"draggable": bool, // флаг возможности перемещения объекта (определяет наличие полей: current_value / left, top)
 			"current_value": string, // состояние выбранного элемента
@@ -52,6 +54,7 @@ back->front:
 	"count_action": unsigned int, // количество ответных действий
 	"array_actions": [ // массив ответных действий
 		{
+			"apparat_id": int, // id аппаратуры
 			"action_id": int, // id элемента, должного именить своё состояние
 			"action_value": string // необходимое состояние action-элемента
 		}, ...
