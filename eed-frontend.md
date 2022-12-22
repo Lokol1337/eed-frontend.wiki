@@ -22,6 +22,7 @@ back->front:
 
 	"validation": bool, // флаг, определяющий правильность действия студента
 	"has_action": bool, // флаг, определяющий наличие ответных действий (array_actions) со стороны аппаратуры
+        "annotation": string, // текст шага
 	"count_action": unsigned int, // количество ответных действий
 	"array_actions": [ // массив ответных действий
 		{
@@ -47,6 +48,7 @@ back->front:
 
 	"validation": bool, // флаг, определяющий правильность действия студента
 	"has_action": bool, // флаг, определяющий наличие ответных действий (array_actions) со стороны аппаратуры
+        "annotation": string, // текст шага
 	"count_action": unsigned int, // количество ответных действий
 	"array_actions": [ // массив ответных действий
 		{
