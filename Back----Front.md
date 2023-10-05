@@ -13,6 +13,7 @@ front->back:
 
 back->front 
 {
+
     "status": bool,
     "session_hash": string,
     "apparats": [
@@ -31,6 +32,7 @@ back->front
 
 front->back:
 {
+
     "session_hash": string,
     "apparat_id": integer,
     "map_id": integer,
@@ -39,6 +41,7 @@ front->back:
 
 back->front 
 {
+
     "annotation": string, // текст шага
 	"next_actions": [ // массив следующих действий
 		{
@@ -81,6 +84,7 @@ back->front
 
 front->back:
 {
+
     "session_hash": string,
     "element_id": integer
 }
@@ -88,6 +92,7 @@ front->back:
 
 back->front: 
 {
+
     "validation": bool, // флаг, определяющий правильность действия студента
     "annotation": string, // текст шага, если аннотация не изменилась -> "" 
     "stage_change": bool, // флаг смены stage (этапа)
@@ -139,6 +144,7 @@ back->front:
 
 front->back
 {
+
     "session_hash": string,
     "apparat_name": string,
     "operation": "addApparat",
@@ -146,6 +152,7 @@ front->back
 
 back->front 
 {
+
     "apparat_id": integer,
     "status": bool, // нет ли такое имя аппаратуры в БД: true - если добавление успешно, иначе - false
     "elements": [
@@ -176,6 +183,7 @@ back->front
 
 front->back: 
 {
+
     "session_hash": string,
     "apparat_id": integer,
     "block_name": string,
@@ -187,6 +195,7 @@ front->back:
 
 back->front:
 {
+
     "block_id": integer,
     "status": bool, // нет ли такого имя блока в БД: true - если добавление успешно, иначе - false
     "error": string
@@ -196,6 +205,7 @@ back->front:
 
 front->back: 
 {
+
     "session_hash": string,
     "apparat_id": integer,
     "block_id": integer,
@@ -212,6 +222,7 @@ front->back:
 
 back->front 
 {
+
     "status": bool, // true - если добавление успешно, иначе - false
     "error": string
 }
@@ -220,6 +231,7 @@ back->front
 
 front->back: 
 {
+
     "session_hash": string,
     "operation": "addCondision",
     "element_id": integer,
@@ -227,6 +239,7 @@ front->back:
 
 back->front 
 {
+
     "condision_id": integer,
     "status": bool, // true - если добавление успешно, иначе - false
     "error": string
@@ -236,6 +249,7 @@ back->front
 
 front->back: 
 {
+
     "session_hash": string,
     "element_id": integer,
     "conditions": [
@@ -256,6 +270,7 @@ front->back:
 
 back->front 
 {
+
     "status": bool, // true - если добавление успешно, иначе - false
     "error": string
 }
@@ -264,6 +279,7 @@ back->front
 
 front->back: 
 {
+
     "session_hash": string,
     "element" {
         "type": string,
@@ -273,6 +289,7 @@ front->back:
 
 back->front 
 {
+
     "element_id": int,
     "status": bool, // нет ли такого имя блока в БД: true - если добавление успешно, иначе - false
     "error": string
