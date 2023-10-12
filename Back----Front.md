@@ -161,6 +161,7 @@ front->back
 
     "session_hash": string,
     "apparat_name": string,
+    "apparat_description": string,
     "operation": "addApparat",
 }
 
