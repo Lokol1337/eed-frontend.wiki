@@ -95,7 +95,7 @@ back->front:
 
     "validation": bool, // флаг, определяющий правильность действия студента
     "annotation": string, // текст шага, если аннотация не изменилась -> "" 
-    "stage_change": bool, // флаг смены stage (этапа)
+    "stage_change": bool, // флаг смены stage (этапа)a
     "selected_element": {
         "element_id": integer, // id элемента, который нужно подсветить
         "position": {
@@ -139,6 +139,20 @@ back->front:
 ---
 
 ## РЕДАКТОР АППАРАТУРЫ
+
+### ПЕРВЫЙ ЗАПРОС
+
+front->back
+{
+
+    "session_hash": string
+}
+
+back->front 
+{
+
+    "status": bool
+}
 
 ### НАЗВАНИЕ АППАРАТУРЫ
 
