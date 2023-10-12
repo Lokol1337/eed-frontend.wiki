@@ -170,7 +170,46 @@ back->front
 
     "apparat_id": integer,
     "status": bool, // нет ли такое имя аппаратуры в БД: true - если добавление успешно, иначе - false
-    "elements": [
+    "error": string
+}
+
+### ДОБАВЛЕНИЕ БЛОКА
+
+front->back: 
+{
+
+    "session_hash": string,
+    "apparat_id": integer,
+    "block_name": string,
+    "operation": "addBlock",
+    "width": integer,
+    "height": integer,
+    "src": string
+}
+
+back->front:
+{
+
+    "block_id": integer,
+    "status": bool, // нет ли такого имя блока в БД: true - если добавление успешно, иначе - false
+    "error": string
+}
+
+### ЗАГРУЗКА ЭЛЕМЕНТОВ ДЛЯ РЕДАКТОРА
+
+front->back:
+{
+
+    "session_hash": string,
+    "operation": "loadElements",
+}
+
+back->front:
+{
+
+"status": bool,
+"error": string,
+"elements": [
         {
             "id": integer,
             "type": string,
@@ -191,29 +230,6 @@ back->front
             ]
         }
     ]
-    "error": string
-}
-
-### ДОБАВЛЕНИЕ БЛОКА
-
-front->back: 
-{
-
-    "session_hash": string,
-    "apparat_id": integer,
-    "block_name": string,
-    "operation": "addBlock",
-    "width": integer,
-	"height": integer,
-    "src": string
-}
-
-back->front:
-{
-
-    "block_id": integer,
-    "status": bool, // нет ли такого имя блока в БД: true - если добавление успешно, иначе - false
-    "error": string
 }
 
 ### ДОБАВЛЕНИЕ ЭЛЕМЕНТА ИЛИ КАБЕЛЯ НА БЛОК
