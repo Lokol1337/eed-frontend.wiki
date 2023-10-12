@@ -145,7 +145,8 @@ back->front:
 front->back
 {
 
-    "session_hash": string
+    "session_hash": string,
+    "operation": "connect",
 }
 
 back->front 
