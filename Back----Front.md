@@ -183,8 +183,6 @@ front->back:
     "apparat_id": integer,
     "block_name": string,
     "operation": "addBlock",
-    "width": integer,
-    "height": integer,
     "src": string
 }
 
