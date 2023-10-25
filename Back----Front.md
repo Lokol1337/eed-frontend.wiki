@@ -43,14 +43,14 @@ back->front
 {
 
     "annotation": string, // текст шага
-	"next_actions": [ // массив следующих действий
-		{
-			"block_id": integer, // id аппаратуры
+    "next_actions": [ // массив следующих действий
+        {
+            "block_id": integer, // id аппаратуры
             "elements": [
                 "element_id": integer, // id элемента, который нужно подсветить
             ]
-		}
-	],
+	}
+    ],
     "blocks": [
         {
             "block_id": integer,
@@ -104,8 +104,8 @@ back->front:
         }
     },
     "actions": [ // массив ответных действий 
-		{
-			"block_id": integer, // id аппаратуры
+        {
+	    "block_id": integer, // id аппаратуры
             "elements": [
                 {
                     "element_id": integer, // id элемента, должного совершить ответное действие
@@ -121,18 +121,18 @@ back->front:
                     "end_element_id": integer, -- --> block_elements -> head_cable
                 }
             ]
-		}
-	],
-	"steps": [ // массив следующих действий
-		{
-			"block_id": integer, // id аппаратуры
+	}
+    ],
+    "steps": [ // массив следующих действий
+        {
+	    "block_id": integer, // id аппаратуры
             "elements": [
                 {
                     "element_id": integer, // id элемента, который нужно подсветить
                 }
             ]
-		}
-	],
+        }
+    ],
     "finish": bool // Завершена ли попытка
 }
 
@@ -242,7 +242,7 @@ front->back:
     "element": {
         "element_id": integer,
         "x": double, // всё - относительно оригинального размера блока
-	    "y": double, // всё - относительно оригинального размера блока
+	"y": double, // всё - относительно оригинального размера блока
         "width": double, // всё - относительно оригинального размера блока
         "height": double, // всё - относительно оригинального размера блока
         "src": string
@@ -360,20 +360,20 @@ back->front:
 	"count_action": unsigned integer, // количество ответных действий
 	"array_actions": [ // массив ответных действий
 		{
-			"apparat_id": integer, // id аппаратуры
-			"action_id": integer, // id элемента, должного именить своё состояние	
-			"action_value": string // необходимое состояние action-элемента
+		    "apparat_id": integer, // id аппаратуры
+		    "action_id": integer, // id элемента, должного именить своё состояние	
+		    "action_value": string // необходимое состояние action-элемента
 		}, ...
 	],
 	"count_next": unsigned integer, // количество следующих действий
 	"next_actions": [ // массив следующих действий
 		{
-			"apparat_id": integer, // id аппаратуры
-			"next_id": integer, // id элемента, должного именить своё состояние
-			"draggable": bool, // флаг возможности перемещения объекта (определяет наличие полей: current_value / left, top)
-			"current_value": string, // состояние выбранного элемента
-			"left": double, // относительное положение элемента от левого края картинки аппаратуры
-			"top": double // относительное положение элемента от верхнего края картинки аппаратуры
+		    "apparat_id": integer, // id аппаратуры
+		    "next_id": integer, // id элемента, должного именить своё состояние
+		    "draggable": bool, // флаг возможности перемещения объекта (определяет наличие полей: current_value / left, top)
+		    "current_value": string, // состояние выбранного элемента
+		    "left": double, // относительное положение элемента от левого края картинки аппаратуры
+		    "top": double // относительное положение элемента от верхнего края картинки аппаратуры
 		}, ...
 	],
 	"finish": bool // Завершена ли попытка
