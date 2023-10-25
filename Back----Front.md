@@ -182,8 +182,8 @@ front->back:
     "session_hash": string,
     "apparat_id": integer,
     "block_name": string,
+    "src": string,
     "operation": "addBlock",
-    "src": string
 }
 
 back->front:
@@ -257,20 +257,20 @@ back->front
     "error": string
 }
 
-### ДОБАВЛЕНИЕ CONDISION
+### ДОБАВЛЕНИЕ CONDITION
 
 front->back: 
 {
 
     "session_hash": string,
-    "operation": "addCondision",
+    "operation": "addCondition",
     "element_id": integer,
 }
 
 back->front 
 {
 
-    "condision_id": integer,
+    "condition_id": integer,
     "status": bool, // true - если добавление успешно, иначе - false
     "error": string
 }
@@ -282,20 +282,17 @@ front->back:
 
     "session_hash": string,
     "element_id": integer,
-    "conditions": [
-        {
-            "condision_id": integer,
-            "positions": [
-                "position": {
-                    "angle": integer, -- --> градусы
-                    "src": text, -- --> ОТНОСИТЕЛЬНЫЙ путь до оригинальной фотографии
-                },
-                "order": integer,
-                "src": string,
-            ]
-        }
+
+    "condition_id": integer,
+    "positions": [
+        "position": {
+            "angle": integer, -- --> градусы
+            "src": text, -- --> ОТНОСИТЕЛЬНЫЙ путь до оригинальной фотографии
+        },
+        "order": integer,
+        "src": string,
     ],
-    "operation": "addCondisionPositions",
+    "operation": "addConditionPositions",
 }
 
 back->front 
