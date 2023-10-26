@@ -238,7 +238,7 @@ back->front:
         "bolts": [...],
         "jumpers": [...],
         "lights": [...], 
-        "arrows" [...]
+        "arrows": [...]
         ]
 }
 ```
