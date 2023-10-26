@@ -206,6 +206,7 @@ front->back:
 }
 
 back->front:
+```json
 {
     "status": bool,
     "error": string,
@@ -240,6 +241,7 @@ back->front:
         "arrows" [...]
         ]
 }
+```
 
 ### ДОБАВЛЕНИЕ ЭЛЕМЕНТА ИЛИ КАБЕЛЯ НА БЛОК
 
