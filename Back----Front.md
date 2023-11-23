@@ -222,7 +222,7 @@ back->front:
                         "is_new_condition": bool, // пустой ли выбранный массив состояний, редактировать доступные шаблоны нельзя, но можно добавлять
                         "condition_positions": [
                             {
-                                "condition_position_id": integer,
+                                "condition_group_id": integer,
                                 "angle": integer, -- --> градусы
                                 "order": integer, -- --> порядок переключения состояний
                                 "src": text, -- --> ОТНОСИТЕЛЬНЫЙ путь до оригинальной фотографии
