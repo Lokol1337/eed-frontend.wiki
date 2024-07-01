@@ -1,7 +1,7 @@
 ```javascript
 apparats: [
         {
-          id: int,
+          id: Integer,
           name: String,
           description: String,
           normatives: [
