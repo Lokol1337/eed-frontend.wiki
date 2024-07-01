@@ -1,4 +1,4 @@
-```json
+```javascript
 apparats: [
         {
           id: int,
