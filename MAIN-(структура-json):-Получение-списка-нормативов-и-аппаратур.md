@@ -6,7 +6,7 @@ apparats: [
           description: String,
           normatives: [
             {
-                id: int,
+                id: Integer,
                 name: String,
             },
           ]
