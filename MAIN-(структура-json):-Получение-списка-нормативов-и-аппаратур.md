@@ -1,3 +1,5 @@
+Для получения такого json нужно отправить json {"operation": "getListApparatsNormatives"}
+
 ```javascript
 apparats: [
         {
