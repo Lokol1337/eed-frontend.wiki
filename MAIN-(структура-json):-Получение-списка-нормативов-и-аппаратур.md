@@ -1,6 +1,17 @@
-Для получения такого json нужно отправить json {"operation": "getListApparatsNormatives"}
+FRONT -> BACK
 
 ```javascript
+{
+"operation": "getListApparatsNormatives"
+}
+```
+
+---
+
+BACK -> FRONT
+
+```javascript
+{
 apparats: [
         {
           id: Integer,
@@ -14,4 +25,5 @@ apparats: [
           ]
         },
       ]
+}
 ```
