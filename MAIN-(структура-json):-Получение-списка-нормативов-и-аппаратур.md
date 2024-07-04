@@ -2,7 +2,7 @@ FRONT -> BACK
 
 ```javascript
 {
-    "operation": "getListApparatsNormatives"
+    "operation": "getListEquipmentsNormatives"
 }
 ```
 
@@ -13,7 +13,7 @@ BACK -> FRONT
 ```javascript
 {
     isAdmin: Boolean,
-    apparats: [
+    equipments: [
         {
           id: Integer,
           name: String,
