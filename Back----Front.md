@@ -415,9 +415,16 @@ back->front:
 front -> back
 
 ```json
-{"operation": "setInitNormConfig", 
- "apparat_id": "integer",
+{
+ "operation": "setInitNormConfig", 
+ "equipment_id": "integer",
  "array_actions": [
- ]
+                   {
+                    "apparat_id": 2, 
+                    "action_id": 2401, 
+                    "action_value": "on"/12323,
+                    "tag": "button"
+                    }
+                   ]
 }
 ```
