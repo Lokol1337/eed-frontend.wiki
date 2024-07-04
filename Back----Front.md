@@ -415,9 +415,9 @@ back->front:
 front -> back
 
 ```json
-{operation: "setInitNormConfig", 
- apparat_id: integer,
- array_actions: [
+{"operation": "setInitNormConfig", 
+ "apparat_id": "integer",
+ "array_actions": [
  ]
 }
 ```
