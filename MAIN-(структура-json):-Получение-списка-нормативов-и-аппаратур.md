@@ -17,6 +17,7 @@ BACK -> FRONT
         {
           id: Integer,
           name: String,
+          name_eng: String,
           description: String,
           normatives: [
             {
