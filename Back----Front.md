@@ -409,3 +409,15 @@ back->front:
 	"failed": bool // Выбрасывание ошибки в случае, если пользователь сделал слишком много неправильных действий и стоит вывести сообщение об этом
 
 }
+
+## РЕДАКТОР НОРМАТИВОВ АППАРАТУРЫ
+
+front -> back
+
+```json
+{operation: "setInitNormConfig", 
+ apparat_id: integer,
+ array_actions: [
+ ]
+}
+```
