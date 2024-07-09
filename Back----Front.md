@@ -414,10 +414,12 @@ back->front:
 
 front -> back
 
+### Начальная конфигурация
+
 ```json
 {
  "operation": "setInitNormConfig", 
- "equipment_id": "integer",
+ "equipment_id": 1,
  "array_actions": [
                    {
                     "apparat_id": 2, 
@@ -426,5 +428,38 @@ front -> back
                     "tag": "button"
                     }
                    ]
+}
+```
+
+### Добавление шагов норматива
+
+```json
+{
+ "operation": "addNewStep", 
+ "equipment_id": 1,
+ "step": 1,      // номер шага
+ "order": false, // если order == true - значит важен порядок и нужно в параметре sub_step передать номер шага, либо передавать все шаги последовательно
+ "sub_steps": [
+      {
+        "sub_step": 0,
+        "action_id": 11012,
+        "current_value": "on",
+      },
+      {
+        "sub_step": 1,
+        "action_id": 1019,
+        "current_value": "off"
+      },
+      {...} 
+ ],
+ "array_actions": [
+       {
+           "apparat_id": 2, 
+           "action_id": 2401, 
+           "action_value": "on"/12323,
+           "tag": "button"
+       },
+       {...}
+   ]
 }
 ```
