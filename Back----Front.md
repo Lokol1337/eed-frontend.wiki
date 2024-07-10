@@ -438,6 +438,7 @@ front -> back
 {
  "operation": "addNewStep", 
  "equipment_id": 1,
+ "norm_id": 2,
  "step": 1,      // номер шага
  "order": false, // если order == true - значит важен порядок и нужно в параметре sub_step передать номер шага, либо передавать все шаги последовательно
  "sub_steps": [
