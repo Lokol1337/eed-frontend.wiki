@@ -414,13 +414,11 @@ back->front:
 
 front -> back
 
-### =
-
 ### Начальная конфигурация
 
 ```json
 {
- "operation": "setInitNormConfig", 
+ "operation": "setInitNormConfig",
  "equipment_id": 1,
  "array_actions": [
                    {
