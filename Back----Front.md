@@ -420,6 +420,7 @@ front -> back
 {
  "operation": "setInitNormConfig",
  "equipment_id": 1,
+ "norm_id": 2,    // id текущего норматива для выбранного оборудования
  "array_actions": [
                    {
                     "apparat_id": 2, 
