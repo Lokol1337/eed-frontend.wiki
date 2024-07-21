@@ -412,9 +412,9 @@ back->front:
 
 ## РЕДАКТОР НОРМАТИВОВ АППАРАТУРЫ
 
-front -> back
-
 ### Добавление нового норматива
+
+front -> back
 
 ```json
 {
@@ -424,10 +424,32 @@ front -> back
 }
 ```
 
-Возвращается:
+back -> front
+
 ```json
 {
- "norm_id": 11,,
+ "norm_id": 11,
+ "status": "OK"
+}
+```
+
+### Изменение норматива
+
+front -> back
+
+```json
+{
+ "operation": "editNorm",
+ "equipment_id": 1,
+ "norm_id": 11,
+ "name": "Приведение в другое состояние состояние"
+}
+```
+
+back -> front
+
+```json
+{
  "status": "OK"
 }
 ```
@@ -435,6 +457,8 @@ front -> back
 
 
 ### Начальная конфигурация
+
+front -> back
 
 ```json
 {
@@ -447,12 +471,15 @@ front -> back
                     "action_id": 2401, 
                     "action_value": "on"/12323,
                     "tag": "button"
-                    }
+                    },
+                    {...}
                    ]
 }
 ```
 
 ### Добавление шагов норматива
+
+front -> back
 
 ```json
 {
