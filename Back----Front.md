@@ -433,13 +433,13 @@ back -> front
 }
 ```
 
-### Изменение норматива
+### Изменение названия норматива
 
 front -> back
 
 ```json
 {
- "operation": "editNorm",
+ "operation": "editNormName",
  "equipment_id": 1,
  "norm_id": 11,
  "name": "Приведение в другое состояние состояние"
@@ -484,6 +484,44 @@ front -> back
 ```json
 {
  "operation": "addNewStep", 
+ "equipment_id": 1,
+ "norm_id": 2,
+ "step": 1,      // номер шага
+ "order": false, // если order == true - значит важен порядок и нужно в параметре sub_step передать номер шага, либо передавать все шаги последовательно
+ "sub_steps": [
+      {
+        "sub_step": 0,
+        "action_id": 11012,
+        "current_value": "on",
+      },
+      {
+        "sub_step": 1,
+        "action_id": 1019,
+        "current_value": "off"
+      },
+      {...} 
+ ],
+ "array_actions": [
+       {
+           "apparat_id": 2, 
+           "action_id": 2401, 
+           "action_value": "on"/12323,
+           "tag": "button"
+       },
+       {...}
+   ],
+   "annotation": "Нажать кнопку Выкл.Зв. на упаковке ЩКНЧ2."
+}
+```
+
+
+### Изменение норматива
+
+front -> back
+
+```json
+{
+ "operation": "editNorm", 
  "equipment_id": 1,
  "norm_id": 2,
  "step": 1,      // номер шага
